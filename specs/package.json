@@ -1,0 +1,11 @@
+{
+  "name": "k6-script",
+  "version": "1.0.0",
+  "description": "This k6 test",
+  "main": "getapi.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Tap perfomance",
+  "license": "ISC"
+}
